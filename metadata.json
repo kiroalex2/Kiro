@@ -1,0 +1,6 @@
+{
+  "name": "Cairo Rooftop Runner",
+  "description": "An action-packed 3D browser runner game across sunset Cairo rooftops with obstacle dodging, scarab collecting, dynamic weather transitions (sunset, Khamaseen sandstorms, golden hour haze), 7-day daily login rewards, consecutive streaks, and atmospheric Egyptian visuals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
